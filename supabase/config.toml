@@ -1,0 +1,16 @@
+# Konfigurasi Supabase CLI untuk REVA CLINIC
+# Dokumentasi: https://supabase.com/docs/guides/local-development/cli/config
+project_id = "reva-clinic"
+
+[db.seed]
+enabled = true
+sql_paths = ["./seed.sql"]
+
+[functions.admin-create-user]
+verify_jwt = true
+
+[functions.send-notification]
+verify_jwt = true
+
+[functions.daily-report]
+verify_jwt = false
